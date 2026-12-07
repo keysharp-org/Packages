@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "name": "adash",
+  "owner": "Chunjee",
+  "version": "0.8.0",
+  "revision": 1,
+  "published": "2026-12-07T00:00:00+00:00",
+  "entry": "src/adash.ahk",
+  "engines": {
+    "autohotkey": ">=2.0"
+  },
+  "platforms": [
+    "any"
+  ],
+  "capabilities": [],
+  "dependencies": {},
+  "source": {
+    "kind": "git",
+    "repository": "adash-ahk/adash.ahk",
+    "commit": "8dca48badc93087e0f4c826273c31a7a261ebead",
+    "path": "v0.8.0",
+    "url": "https://adash.app"
+  },
+  "artifacts": {
+    "any": {
+      "sha256": "0025b66a3659901a01fb9551dee88b6d53744ffdc89a8bf9e383e6ee8b8133a4",
+      "size": 21153,
+      "sources": [
+        "https://github.com/keysharp-org/Packages/releases/download/pkg/Chunjee/adash/0.8.0-r1/adash-0.8.0-r1-any.kspkg"
+      ]
+    }
+  }
+}
