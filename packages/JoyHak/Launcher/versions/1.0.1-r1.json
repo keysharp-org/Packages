@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "name": "Launcher",
+  "owner": "JoyHak",
+  "version": "1.0.1",
+  "revision": 1,
+  "published": "2026-12-28T00:00:00+00:00",
+  "entry": "src/launcher.ahk",
+  "engines": {
+    "autohotkey": ">=2.0"
+  },
+  "platforms": [
+    "any"
+  ],
+  "capabilities": [],
+  "dependencies": {},
+  "source": {
+    "kind": "git",
+    "repository": "JoyHak/Launcher",
+    "commit": "95de5d176c9584471aae73e036a6858d88872034",
+    "path": "1.0.1",
+    "url": "https://www.autohotkey.com/boards/viewtopic.php?f=83&t=140805"
+  },
+  "artifacts": {
+    "any": {
+      "sha256": "383097de7e502a2b561ea30c615ac4526ec3c0fe3cee77a401549be062ca0f4e",
+      "size": 15692,
+      "sources": [
+        "https://github.com/keysharp-org/Packages/releases/download/pkg/JoyHak/Launcher/1.0.1-r1/Launcher-1.0.1-r1-any.kspkg"
+      ]
+    }
+  }
+}
